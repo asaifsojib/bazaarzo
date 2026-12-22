@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="bn"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAZAARZO by SAiF — বাজার এখন ঘরে বসেই | Online Grocery Kulaura</title>
+<meta name="description" content="BAZAARZO by SAiF — online grocery shopping for Kulaura, Bhatera and Moulvibazar. চাল, ডাল, তেল, সবজি, মাছ, মাংস ঘরে বসেই অর্ডার করুন। Cash on delivery.">
+<meta property="og:title" content="BAZAARZO by SAiF — বাজার এখন ঘরে বসেই">
+<meta property="og:description" content="Groceries delivered home in Kulaura. Cash on delivery.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23006A4E'/%3E%3Ctext x='32' y='43' font-size='34' font-family='Arial' font-weight='bold' fill='%23F7F5EF' text-anchor='middle'%3EB%3C/text%3E%3Ccircle cx='48' cy='16' r='6' fill='%23C6A15B'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",Arial,sans-serif;background:#fff;color:#0F1111;overflow-x:hidden}
+a{color:#007185;text-decoration:none}button{font:inherit;cursor:pointer}input,select,textarea{font:inherit}
+.topbar{background:#131921;color:#fff;font-size:13px;padding:7px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:50;background:#131921;color:#fff;padding:10px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.logo{font-weight:900;font-size:25px;letter-spacing:-.02em;color:#fff;white-space:nowrap}.logo span{color:#FEBD69}.logo small{display:block;font-size:9px;letter-spacing:.22em;color:#D5D9D9;font-weight:700}
+.search{flex:1;display:flex;background:#fff;border-radius:6px;overflow:hidden;min-width:0;border:3px solid transparent}.search:focus-within{border-color:#FEBD69}
+.search input{flex:1;border:0;padding:11px 14px;outline:0;min-width:0;font-size:15px}
+.search button{border:0;background:#FEBD69;color:#131921;padding:0 22px;font-weight:800}
+.loc{border:0;background:transparent;color:#fff;border-radius:4px;padding:9px 6px;font-weight:700;max-width:140px}
+.loc option{color:#111}
+.cartbtn{background:transparent;color:#fff;border:0;padding:8px 6px;font-weight:800;white-space:nowrap;font-size:15px}
+.cartbtn b{background:#F08804;color:#fff;border-radius:50%;padding:1px 7px}
+.callbtn{color:#fff;font-weight:700;white-space:nowrap;font-size:14px}
+.subnav{background:#232F3E;color:#fff;padding:8px 16px;display:flex;gap:18px;overflow-x:auto;font-size:14px;white-space:nowrap}
+.subnav button{background:none;border:0;color:#fff;padding:0;font-weight:600}
+.wrap{max-width:1240px;width:100%;margin:auto;padding:0 16px}
+.hero{margin:0 -16px;position:relative;background:#EAF3EE}
+.hero img{width:100%;height:320px;object-fit:cover;display:block}
+.hero-card{position:absolute;left:32px;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.96);border-radius:8px;padding:24px 26px;max-width:430px;box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.hero h1{font-size:36px;line-height:1.15;margin:4px 0 8px}.hero p{color:#37475A;line-height:1.55;margin:6px 0}
+.eyebrow{color:#007600;font-weight:800;letter-spacing:.06em;font-size:12px}
+.hero .cta{background:#FFD814;border:1px solid #FCD200;color:#0F1111;border-radius:999px;padding:11px 24px;font-weight:700;box-shadow:0 2px 5px rgba(0,0,0,.12)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #D5D9D9;border-radius:8px;margin:18px auto;overflow:hidden}
+.trust div{padding:14px 16px;border-right:1px solid #E7E7E7;background:#fff}.trust div:last-child{border-right:0}.trust b{color:#007600}
+h2{font-size:24px;margin:30px 0 4px;font-weight:800}.sub{color:#565959;margin:0 0 14px;font-size:14px}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cat{background:#fff;border:1px solid #D5D9D9;border-radius:8px;padding:0 0 10px;text-align:center;font-weight:700;overflow:hidden;font-size:14px}
+.cat img{width:100%;height:82px;object-fit:cover;display:block;margin-bottom:8px}
+.cat:hover{box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.cat.active{border-color:#007600;outline:2px solid #007600}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0;padding:10px 0;border-top:1px solid #E7E7E7;border-bottom:1px solid #E7E7E7}
+.toolbar select,.toolbar label{background:#F0F2F2;border:1px solid #D5D9D9;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.card{background:#fff;border:1px solid #E7E7E7;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.card:hover{box-shadow:0 3px 12px rgba(0,0,0,.13)}
+.pimg{position:relative;cursor:pointer}.pimg img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block;background:#F7F7F7}
+.off{position:absolute;top:8px;left:8px;background:#CC0C39;color:#fff;font-size:12px;font-weight:800;padding:4px 8px;border-radius:4px}
+.card h3{margin:4px 0 0;font-size:16px;line-height:1.35;cursor:pointer}.card h3:hover{color:#C7511F}
+.en{color:#565959;font-size:13px}.unit{font-size:13px;color:#565959}
+.price{font-size:22px;font-weight:800}.price sup{font-size:13px}.old{text-decoration:line-through;color:#565959;font-size:14px;margin-left:6px}
+.demo{font-size:11px;color:#B12704;font-weight:700}
+.stock{font-size:13px;color:#007600;font-weight:700}.stock.out{color:#B12704}
+.row{display:flex;gap:8px;align-items:center;margin-top:auto;padding-top:6px}
+.stepper{display:flex;align-items:center;border:1px solid #D5D9D9;border-radius:999px;overflow:hidden;background:#F0F2F2}
+.stepper button{width:30px;height:36px;border:0;background:transparent;font-size:17px;font-weight:800}.stepper span{min-width:24px;text-align:center;font-weight:800}
+.add{flex:1;background:#FFD814;border:1px solid #FCD200;color:#0F1111;border-radius:999px;padding:10px 6px;font-weight:700;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.add:hover{background:#F7CA00}.add:disabled{background:#E7E7E7;border-color:#D5D9D9;color:#888}
+.offer{background:#FEF8E7;border:1px solid #F3D27A;border-radius:8px;padding:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.offer code{background:#fff;border:1px dashed #B12704;padding:5px 12px;border-radius:4px;font-weight:900;color:#B12704}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.steps div,.faq div{background:#fff;border:1px solid #D5D9D9;border-radius:8px;padding:18px}
+.faq{display:grid;gap:10px}
+footer{background:#232F3E;color:#DDD;margin-top:40px;padding:34px 16px}.foot{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+.drawer{position:fixed;inset:0;background:rgba(15,17,17,.55);z-index:80;display:none}.drawer.open{display:block}
+.panel{position:absolute;right:0;top:0;height:100%;width:min(440px,100%);background:#fff;padding:20px;overflow:auto}
+.panel h2{margin-top:0}.x{float:right;border:0;background:#F0F2F2;width:38px;height:38px;border-radius:50%;font-size:18px}
+.citem{display:flex;gap:12px;border-bottom:1px solid #E7E7E7;padding:12px 0}.citem img{width:72px;height:54px;object-fit:cover;border-radius:6px}.citem .grow{flex:1}
+.mini{border:1px solid #D5D9D9;background:#F0F2F2;border-radius:999px;padding:5px 11px;font-weight:800}
+.totalbox{background:#F7F7F7;border:1px solid #E7E7E7;border-radius:8px;padding:16px;line-height:1.9}
+.bigbtn{width:100%;background:#FFD814;border:1px solid #FCD200;color:#0F1111;border-radius:999px;padding:14px;font-weight:800;margin-top:12px}
+.ghost{width:100%;background:#fff;color:#0F1111;border:1px solid #D5D9D9;border-radius:999px;padding:12px;font-weight:700;margin-top:8px}
+dialog{border:0;border-radius:10px;padding:0;width:min(620px,94vw)}dialog::backdrop{background:rgba(15,17,17,.55)}
+.modal{padding:22px}.modal .dimg{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;display:block}
+.field{margin:12px 0}.field label{font-weight:700;display:block;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:11px;border:1px solid #888C8C;border-radius:6px;background:#fff}
+.err{color:#B12704;font-size:13px;min-height:16px}
+.success{background:#EAF7EA;border:1px solid #7FC97F;border-radius:8px;padding:16px;line-height:1.7}
+.hidden{display:none!important}.note{font-size:13px;color:#565959}
+.admin{background:#fff;border:2px dashed #F08804;border-radius:8px;padding:20px;margin:24px auto}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#067D62;color:#fff;padding:12px 20px;border-radius:999px;z-index:99;display:none;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:820px){.hero img{height:250px}.hero-card{left:16px;right:16px;max-width:none;padding:18px}.hero h1{font-size:28px}.cats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr)}.trust div{border-bottom:1px solid #E7E7E7}.steps{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.callbtn{display:none}.loc{display:none}header{flex-wrap:wrap}.search{order:3;flex-basis:100%}.logo{font-size:21px}}
+@media(max-width:420px){.grid{gap:9px}.card{padding:9px}.price{font-size:18px}.add{font-size:13px}.stepper button{width:25px}.cat img{height:64px}}
+</style></head>
+<body>
+<div class="topbar"><span>কুলাউড়া · ভাটেরা · মৌলভীবাজার — Cash on Delivery</span><span>Order: <a href="tel:01603143663" style="color:#F2D492">01603143663</a></span></div>
+<header>
+ <div class="logo">BAZAAR<span>ZO</span><small>BY SAiF</small></div>
+ <div class="search"><input id="q" placeholder="খুঁজুন: চাল, ডিম, তেল, chicken..." aria-label="Search products"><button onclick="applyFilters()">Search</button></div>
+ <select class="loc" id="areaTop" aria-label="Delivery area"><option>Kulaura</option><option>Bhatera</option><option>Moulvibazar</option></select>
+ <a class="callbtn" href="https://wa.me/8801603143663" target="_blank" rel="noopener">WhatsApp Order</a>
+ <button class="cartbtn" onclick="openCart()">Cart <b id="cartCount">0</b> · ৳<span id="cartTotalTop">0</span></button>
+</header>
+<nav class="subnav"><button onclick="setCat('সব')">All</button><button onclick="setOffer()">Today's Deals · অফার</button><button onclick="setCat('সবজি')">Fresh সবজি</button><button onclick="setCat('মাছ ও মাংস')">মাছ ও মাংস</button><button onclick="setCat('চাল ও আটা')">চাল ও আটা</button><button onclick="openCart()">Cart</button><span>Delivery ৳40 · Free over ৳1000</span></nav>
+
+<main class="wrap">
+ <section class="hero">
+  <img src="img/hero.jpg" alt="Fresh grocery market in Bangladesh" width="1240" height="320" fetchpriority="high">
+  <div class="hero-card"><div class="eyebrow">ONLINE GROCERY · KULAURA</div>
+  <h1>বাজার এখন ঘরে বসেই</h1>
+  <p>Groceries delivered home. চাল-ডাল থেকে মাছ-মাংস, সবজি আর নিত্যপ্রয়োজনীয় সবকিছু এক জায়গায়।</p>
+  <button class="cta" onclick="document.getElementById('shop').scrollIntoView()">এখনই বাজার করুন</button>
+  <p class="note">Cash on Delivery · Delivery ৳40 · Free over ৳1000</p></div>
+ </section>
+
+ <section class="trust">
+  <div><b>Fresh বাজার</b><br><span class="note">প্রতিদিনের তাজা সবজি ও মাছ</span></div>
+  <div><b>Cash on Delivery</b><br><span class="note">পণ্য হাতে পেয়ে মূল্য পরিশোধ</span></div>
+  <div><b>Fast in Kulaura</b><br><span class="note">কুলাউড়া ও ভাটেরায় দ্রুত ডেলিভারি</span></div>
+  <div><b>Easy Order</b><br><span class="note">ওয়েবসাইট বা WhatsApp-এ অর্ডার</span></div>
+ </section>
+
+ <h2>ক্যাটাগরি</h2><p class="sub">Categories — tap to filter</p>
+ <section class="cats" id="cats"></section>
+
+ <section class="offer" style="margin-top:24px">
+  <div><b style="font-size:20px">প্রথম অর্ডারে অফার</b><br><span class="note">Promo code <code>SAIF10</code> — 10% off up to ৳100 (demo offer)</span></div>
+  <button class="cta" style="background:#006A4E;color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:900" onclick="setOffer()">অফারের পণ্য দেখুন</button>
+ </section>
+
+ <h2 id="shop">আজকের বাজার</h2><p class="sub">Products — demo/sample prices until Saif sets real prices.</p>
+ <div class="toolbar">
+  <select id="sort" onchange="applyFilters()"><option value="pop">Sort: Popular</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="off">Discount: High</option></select>
+  <label><input type="checkbox" id="offerOnly" onchange="applyFilters()"> Offers only</label>
+  <label><input type="checkbox" id="stockOnly" onchange="applyFilters()"> In stock</label>
+  <span class="note" id="count"></span>
+ </div>
+ <section class="grid" id="grid"></section>
+ <p id="empty" class="hidden" style="text-align:center;padding:30px">কোনো পণ্য পাওয়া যায়নি। অন্য নামে খুঁজুন।</p>
+
+ <h2>কীভাবে অর্ডার করবেন</h2><p class="sub">How to order</p>
+ <section class="steps">
+  <div><b>1. পণ্য বাছুন</b><p class="note">Add to cart করুন, পরিমাণ ঠিক করুন।</p></div>
+  <div><b>2. ঠিকানা দিন</b><p class="note">নাম, মোবাইল, ঠিকানা আর ডেলিভারির সময় বেছে নিন।</p></div>
+  <div><b>3. ডেলিভারিতে পেমেন্ট</b><p class="note">বাজার হাতে পেয়ে Cash on Delivery-তে টাকা দিন।</p></div>
+ </section>
+
+ <h2>আমার অর্ডার</h2><p class="sub">My orders on this phone</p>
+ <section id="myOrders"><p class="note">এখনো কোনো অর্ডার নেই।</p></section>
+
+ <h2>সাধারণ প্রশ্ন</h2><p class="sub">FAQ</p>
+ <section class="faq">
+  <div><b>ডেলিভারি চার্জ কত?</b><p class="note">কুলাউড়ায় ৳40। ৳1000-এর বেশি অর্ডারে ফ্রি ডেলিভারি।</p></div>
+  <div><b>পেমেন্ট কীভাবে?</b><p class="note">Cash on Delivery প্রধান। bKash নম্বর Saif পরে যোগ করবেন।</p></div>
+  <div><b>কোথায় ডেলিভারি?</b><p class="note">কুলাউড়া, ভাটেরা ও মৌলভীবাজার এলাকা।</p></div>
+ </section>
+
+ <section id="admin" class="admin hidden">
+  <h2 style="margin-top:0">Admin-lite (local demo)</h2>
+  <p class="note">Local until Supabase Auth is added. Orders and added products stay on this device.</p>
+  <h3>Local orders</h3><div id="adminOrders"></div>
+  <h3>Add product</h3>
+  <div class="field"><label>Product name (Bengali)</label><input id="apName"></div>
+  <div class="field"><label>English name</label><input id="apEn"></div>
+  <div class="field"><label>Category</label><select id="apCat"></select></div>
+  <div class="field"><label>Price ৳</label><input id="apPrice" type="number" min="1"></div>
+  <div class="field"><label>Unit</label><input id="apUnit" value="1 kg"></div>
+  <button class="bigbtn" onclick="addProduct()">Add product locally</button>
+ </section>
+</main>
+
+<footer><div class="foot">
+ <div><div class="logo" style="color:#fff">BAZAAR<span>ZO</span></div><p>বাজার এখন ঘরে বসেই। Groceries delivered home in Kulaura, Bhatera and Moulvibazar.</p><p class="note" style="color:#B9D2C4">Prices shown are demo/sample prices until Saif sets real prices.</p></div>
+ <div><b>Contact</b><p>Call / WhatsApp<br><a href="tel:01603143663" style="color:#F2D492">01603143663</a></p><p><a href="mailto:mail@abdullahsaif.is-a.dev" style="color:#F2D492">mail@abdullahsaif.is-a.dev</a></p></div>
+ <div><b>BAZAARZO</b><p>Cash on Delivery<br>Delivery ৳40 · Free over ৳1000<br>Promo SAIF10 (demo)</p><p class="note" style="color:#B9D2C4">Made by SAiF, Kulaura</p></div>
+</div></footer>
+
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeCart()">
+ <aside class="panel"><button class="x" onclick="closeCart()">×</button><h2>আপনার বাজার</h2>
+ <div id="cartItems"></div>
+ <div class="field"><label>Promo code</label><input id="promo" placeholder="SAIF10"></div>
+ <button class="ghost" onclick="renderCart()">Apply promo</button>
+ <div class="totalbox" id="totals" style="margin-top:14px"></div>
+ <button class="bigbtn" onclick="openCheckout()">Checkout · অর্ডার করুন</button>
+ <button class="ghost" onclick="closeCart()">আরো বাজার করুন</button>
+ </aside>
+</div>
+
+<dialog id="detail"><div class="modal" id="detailBody"></div></dialog>
+<dialog id="checkout"><div class="modal">
+ <button class="x" onclick="document.getElementById('checkout').close()">×</button>
+ <h2 style="margin-top:0">Checkout</h2><div id="coSummary" class="totalbox"></div>
+ <form id="coForm" novalidate>
+  <div class="field"><label>নাম *</label><input id="coName" autocomplete="name"></div>
+  <div class="field"><label>মোবাইল নম্বর *</label><input id="coPhone" inputmode="tel" placeholder="01XXXXXXXXX"></div>
+  <div class="field"><label>এলাকা *</label><select id="coArea"><option>Kulaura</option><option>Bhatera</option><option>Moulvibazar</option></select></div>
+  <div class="field"><label>সম্পূর্ণ ঠিকানা *</label><textarea id="coAddress" rows="2" placeholder="বাসা/রোড/গ্রাম, পরিচিত জায়গা"></textarea></div>
+  <div class="field"><label>ডেলিভারির সময় *</label><select id="coSlot"><option>আজ সকাল ৯টা–১২টা</option><option>আজ দুপুর ১২টা–৩টা</option><option>আজ বিকাল ৩টা–৬টা</option><option>আজ সন্ধ্যা ৬টা–৯টা</option><option>আগামীকাল সকাল</option></select></div>
+  <div class="field"><label>পেমেন্ট *</label><select id="coPay"><option>Cash on Delivery</option><option>bKash</option></select><p class="note" id="bkashNote"></p></div>
+  <div class="field"><label>অর্ডার নোট</label><textarea id="coNote" rows="2"></textarea></div>
+  <div class="err" id="coErr"></div>
+  <button class="bigbtn" type="submit">Place Order · অর্ডার নিশ্চিত করুন</button>
+ </form>
+ <div id="orderDone"></div>
+</div></dialog>
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+<script>
+const CATS=["সব","চাল ও আটা","ডাল ও মসলা","তেল ও ঘি","সবজি","ফল","মাছ ও মাংস","ডিম ও দুধ","নাস্তা ও বিস্কুট","পানীয়","পরিষ্কার-পরিচ্ছন্নতা","বেবি কেয়ার","অফার"];
+const P=[
+["মিনিকেট চাল","Miniket Rice","চাল ও আটা",72,78,"1 kg"],["নাজিরশাইল চাল","Nazirshail Rice","চাল ও আটা",85,0,"1 kg"],["আটা","Atta Flour","চাল ও আটা",55,60,"1 kg"],["ময়দা","Maida","চাল ও আটা",62,0,"1 kg"],
+["মসুর ডাল","Masoor Dal","ডাল ও মসলা",135,150,"1 kg"],["মুগ ডাল","Moong Dal","ডাল ও মসলা",165,0,"1 kg"],["হলুদ গুঁড়া","Turmeric Powder","ডাল ও মসলা",85,95,"200 g"],["মরিচ গুঁড়া","Chilli Powder","ডাল ও মসলা",95,0,"200 g"],["লবণ","Salt","ডাল ও মসলা",42,45,"1 kg"],["চিনি","Sugar","ডাল ও মসলা",125,135,"1 kg"],
+["সয়াবিন তেল","Soybean Oil","তেল ও ঘি",175,190,"1 litre"],["সরিষার তেল","Mustard Oil","তেল ও ঘি",320,350,"1 litre"],["ঘি","Ghee","তেল ও ঘি",650,0,"500 g"],
+["আলু","Potato","সবজি",45,50,"1 kg"],["পেঁয়াজ","Onion","সবজি",95,110,"1 kg"],["রসুন","Garlic","সবজি",180,0,"500 g"],["টমেটো","Tomato","সবজি",80,90,"1 kg"],["শসা","Cucumber","সবজি",60,0,"1 kg"],["কাঁচা মরিচ","Green Chilli","সবজি",40,50,"250 g"],
+["কলা","Banana","ফল",60,70,"1 dozen"],["আপেল","Apple","ফল",280,320,"1 kg"],["কমলা","Orange","ফল",240,0,"1 kg"],["পেঁপে","Papaya","ফল",70,80,"1 kg"],
+["রুই মাছ","Rui Fish","মাছ ও মাংস",380,420,"1 kg"],["ইলিশ মাছ","Hilsa Fish","মাছ ও মাংস",1450,0,"1 kg"],["ব্রয়লার মুরগি","Broiler Chicken","মাছ ও মাংস",190,210,"1 kg"],["গরুর মাংস","Beef","মাছ ও মাংস",780,820,"1 kg"],
+["ডিম","Egg","ডিম ও দুধ",145,155,"12 pcs"],["গরুর দুধ","Cow Milk","ডিম ও দুধ",90,0,"1 litre"],["দই","Yogurt","ডিম ও দুধ",80,90,"500 g"],["পনির","Paneer","ডিম ও দুধ",220,0,"250 g"],
+["বিস্কুট","Biscuits","নাস্তা ও বিস্কুট",60,70,"1 pack"],["চানাচুর","Chanachur","নাস্তা ও বিস্কুট",90,0,"300 g"],["নুডলস","Instant Noodles","নাস্তা ও বিস্কুট",85,95,"4 pack"],["খেজুর","Dates","নাস্তা ও বিস্কুট",450,520,"500 g"],
+["চা পাতা","Tea Leaves","পানীয়",240,270,"500 g"],["কফি","Coffee","পানীয়",320,0,"100 g"],["মিনারেল পানি","Mineral Water","পানীয়",35,40,"2 litre"],["জুস","Juice","পানীয়",120,140,"1 litre"],
+["ডিটারজেন্ট","Detergent","পরিষ্কার-পরিচ্ছন্নতা",180,210,"1 kg"],["সাবান","Soap","পরিষ্কার-পরিচ্ছন্নতা",55,65,"1 pc"],["শ্যাম্পু","Shampoo","পরিষ্কার-পরিচ্ছন্নতা",220,250,"340 ml"],["টুথপেস্ট","Toothpaste","পরিষ্কার-পরিচ্ছন্নতা",145,160,"145 g"],
+["বেবি ডায়াপার","Baby Diaper","বেবি কেয়ার",650,720,"1 pack"],["বেবি লোশন","Baby Lotion","বেবি কেয়ার",280,0,"200 ml"],["শিশু খাবার","Baby Food","বেবি কেয়ার",420,460,"1 pack"]
+].map((r,i)=>({id:i+1,img:"img/"+["rice", "rice2", "flour", "maida", "lentil-red", "lentil-green", "turmeric", "chilli-powder", "salt", "sugar", "oil", "mustard-oil", "ghee", "potato", "onion", "garlic", "tomato", "cucumber", "green-chilli", "banana", "apple", "orange", "papaya", "fish", "hilsa", "chicken", "beef", "egg", "milk", "yogurt", "paneer", "biscuits", "chanachur", "noodles", "dates", "tea", "coffee", "water", "juice", "detergent", "soap", "shampoo", "toothpaste", "diaper", "baby-lotion", "baby-food"][i]+".jpg",bn:r[0],en:r[1],cat:r[2],price:r[3],old:r[4],unit:r[5],stock:i%11!==10,desc:r[0]+" — প্রতিদিনের বাজারের জন্য বাছাই করা। Demo product, real price Saif will set."}));
+let products=[...P,...JSON.parse(localStorage.getItem("bz_extra")||"[]")];
+let activeCat="সব", cart=JSON.parse(localStorage.getItem("bz_cart")||"{}"), qty={};
+const $=id=>document.getElementById(id), money=n=>"৳"+Math.round(n).toLocaleString("en-IN");
+const colors=["#E7F2EB","#FFF3D6","#FDECEA","#EAF0FA","#F3EAF7","#E6F4F1"];
+function toast(m){$("toast").textContent=m;$("toast").style.display="block";setTimeout(()=>$("toast").style.display="none",1800)}
+function saveCart(){localStorage.setItem("bz_cart",JSON.stringify(cart));renderCartBadge()}
+function cartList(){return Object.entries(cart).map(([id,q])=>({p:products.find(x=>x.id==id),q})).filter(x=>x.p&&x.q>0)}
+function subtotal(){return cartList().reduce((s,x)=>s+x.p.price*x.q,0)}
+function totalsCalc(){const sub=subtotal(),promo=$("promo").value.trim().toUpperCase()==="SAIF10"?Math.min(100,sub*.1):0,del=sub===0?0:(sub-promo>=1000?0:40);return{sub,promo,del,total:sub-promo+del}}
+function renderCartBadge(){const n=cartList().reduce((s,x)=>s+x.q,0);$("cartCount").textContent=n;$("cartTotalTop").textContent=Math.round(subtotal())}
+const CATIMG={"সব": "hero", "চাল ও আটা": "rice", "ডাল ও মসলা": "lentil-red", "তেল ও ঘি": "oil", "সবজি": "tomato", "ফল": "banana", "মাছ ও মাংস": "fish", "ডিম ও দুধ": "egg", "নাস্তা ও বিস্কুট": "biscuits", "পানীয়": "juice", "পরিষ্কার-পরিচ্ছন্নতা": "soap", "বেবি কেয়ার": "diaper", "অফার": "groceries-bag"};
+function renderCats(){$("cats").innerHTML=CATS.map(c=>`<button class="cat ${c===activeCat?'active':''}" onclick="setCat('${c}')"><img src="img/${CATIMG[c]||'hero'}.jpg" alt="${c}" width="200" height="82" loading="lazy">${c}</button>`).join("");$("apCat").innerHTML=CATS.slice(1).map(c=>`<option>${c}</option>`).join("")}
+function setCat(c){activeCat=c;$("offerOnly").checked=c==="অফার";renderCats();applyFilters()}
+function setOffer(){setCat("অফার");$("shop").scrollIntoView()}
+function applyFilters(){
+ let list=[...products];const q=$("q").value.trim().toLowerCase();
+ if(activeCat!=="সব"&&activeCat!=="অফার")list=list.filter(p=>p.cat===activeCat);
+ if($("offerOnly").checked||activeCat==="অফার")list=list.filter(p=>p.old>p.price);
+ if($("stockOnly").checked)list=list.filter(p=>p.stock);
+ if(q)list=list.filter(p=>(p.bn+" "+p.en+" "+p.cat).toLowerCase().includes(q));
+ const s=$("sort").value;if(s==="low")list.sort((a,b)=>a.price-b.price);if(s==="high")list.sort((a,b)=>b.price-a.price);if(s==="off")list.sort((a,b)=>((b.old-b.price)||0)-((a.old-a.price)||0));
+ $("count").textContent=list.length+" products";$("empty").classList.toggle("hidden",list.length>0);
+ $("grid").innerHTML=list.map((p,i)=>{const off=p.old>p.price?Math.round((1-p.price/p.old)*100):0;qty[p.id]=qty[p.id]||1;return `<article class="card">
+ <div class="pimg" onclick="detail(${p.id})">${off?`<span class="off">-${off}%</span>`:""}<img src="${p.img||'img/hero.jpg'}" alt="${p.en}" width="600" height="450" loading="lazy"></div>
+ <h3 onclick="detail(${p.id})">${p.bn}</h3><div class="en">${p.en} · ${p.cat}</div><div class="unit">${p.unit}</div>
+ <div><span class="price">${money(p.price)}</span>${p.old?`<span class="old">${money(p.old)}</span>`:""}</div>
+ <div class="stock ${p.stock?"":"out"}">${p.stock?"In stock · আছে":"Out of stock · শেষ"}</div><div class="demo">Demo price</div>
+ <div class="row"><div class="stepper"><button onclick="chgQty(${p.id},-1)">−</button><span id="q${p.id}">${qty[p.id]}</span><button onclick="chgQty(${p.id},1)">+</button></div>
+ <button class="add" ${p.stock?"":"disabled"} onclick="addCart(${p.id})">Add</button></div></article>`}).join("");
+}
+function chgQty(id,d){qty[id]=Math.max(1,Math.min(20,(qty[id]||1)+d));$("q"+id).textContent=qty[id]}
+function addCart(id,n){cart[id]=(cart[id]||0)+(n||qty[id]||1);saveCart();toast("Cart-এ যোগ হয়েছে")}
+function detail(id){const p=products.find(x=>x.id===id);qty[id]=qty[id]||1;
+ $("detailBody").innerHTML=`<button class="x" onclick="document.getElementById('detail').close()">×</button>
+ <img class="dimg" src="${p.img||'img/hero.jpg'}" alt="${p.en}" width="800" height="500">
+ <h2>${p.bn}</h2><p class="sub">${p.en} · ${p.cat}</p><p>${p.desc}</p>
+ <div class="field"><label>Unit option</label><select id="dUnit"><option>${p.unit} — ${money(p.price)}</option><option>Double pack — ${money(p.price*2)}</option></select></div>
+ <div><span class="price">${money(p.price)}</span>${p.old?`<span class="old">${money(p.old)}</span>`:""} <span class="stock">${p.stock?"In stock":"Out of stock"}</span></div>
+ <div class="row" style="margin-top:16px"><div class="stepper"><button onclick="chgQty(${p.id},-1);document.getElementById('dq').textContent=qty[${p.id}]">−</button><span id="dq">${qty[p.id]}</span><button onclick="chgQty(${p.id},1);document.getElementById('dq').textContent=qty[${p.id}]">+</button></div>
+ <button class="add" ${p.stock?"":"disabled"} onclick="addCart(${p.id});document.getElementById('detail').close();openCart()">Add to Cart</button></div>`;
+ $("detail").showModal()}
+function openCart(){renderCart();$("drawer").classList.add("open")}
+function closeCart(){$("drawer").classList.remove("open")}
+function setCartQty(id,q){if(q<=0)delete cart[id];else cart[id]=q;saveCart();renderCart()}
+function renderCart(){const list=cartList();
+ $("cartItems").innerHTML=list.length?list.map(({p,q})=>`<div class="citem"><img src="${p.img||'img/hero.jpg'}" alt="${p.en}" width="72" height="54" loading="lazy"><div class="grow"><b>${p.bn}</b><br><span class="note">${p.en} · ${p.unit} · ${money(p.price)}</span><br>
+ <button class="mini" onclick="setCartQty(${p.id},${q-1})">−</button> <b>${q}</b> <button class="mini" onclick="setCartQty(${p.id},${q+1})">+</button>
+ <button class="mini" onclick="setCartQty(${p.id},0)">Remove</button></div><b>${money(p.price*q)}</b></div>`).join(""):"<p class='note'>Cart খালি। পণ্য যোগ করুন।</p>";
+ const t=totalsCalc();$("totals").innerHTML=`Subtotal: <b>${money(t.sub)}</b><br>Promo discount: <b>−${money(t.promo)}</b><br>Delivery: <b>${t.del===0&&t.sub>0?"FREE":money(t.del)}</b><br><span style="font-size:20px">Total: <b>${money(t.total)}</b></span>${t.sub>0&&t.sub<1000?`<br><span class="note">আর ${money(1000-t.sub)} কিনলেই free delivery</span>`:""}`;
+ renderCartBadge()}
+function openCheckout(){if(!cartList().length){toast("আগে cart-এ পণ্য যোগ করুন");return}closeCart();const t=totalsCalc();
+ $("coSummary").innerHTML=cartList().map(({p,q})=>`${p.bn} × ${q} — ${money(p.price*q)}`).join("<br>")+`<hr>Subtotal ${money(t.sub)} · Discount −${money(t.promo)} · Delivery ${money(t.del)}<br><b>Total ${money(t.total)}</b>`;
+ $("coArea").value=$("areaTop").value;$("orderDone").innerHTML="";$("checkout").showModal()}
+$("coPay").onchange=e=>$("bkashNote").textContent=e.target.value==="bKash"?"bKash number Saif will add. এখন Cash on Delivery নিরাপদ।":"";
+async function sbInsert(table,row){const c=window.BAZAARZO_CONFIG||{};if(!c.SUPABASE_URL||!c.SUPABASE_ANON_KEY)return false;
+ try{const r=await fetch(c.SUPABASE_URL+"/rest/v1/"+table,{method:"POST",headers:{apikey:c.SUPABASE_ANON_KEY,Authorization:"Bearer "+c.SUPABASE_ANON_KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(row)});return r.ok}catch(e){return false}}
+$("coForm").onsubmit=async e=>{e.preventDefault();
+ const name=$("coName").value.trim(),phone=$("coPhone").value.trim(),addr=$("coAddress").value.trim();
+ if(name.length<2)return $("coErr").textContent="সঠিক নাম দিন।";
+ if(!/^01[3-9]\d{8}$/.test(phone))return $("coErr").textContent="সঠিক বাংলাদেশি মোবাইল নম্বর দিন (01XXXXXXXXX)।";
+ if(addr.length<8)return $("coErr").textContent="সম্পূর্ণ ঠিকানা দিন।";
+ $("coErr").textContent="";const t=totalsCalc(),oid="BZ"+Date.now().toString().slice(-8);
+ const items=cartList().map(({p,q})=>({id:p.id,bn:p.bn,en:p.en,price:p.price,qty:q,unit:p.unit}));
+ const order={id:oid,name,phone,area:$("coArea").value,address:addr,slot:$("coSlot").value,payment:$("coPay").value,note:$("coNote").value.trim(),items,subtotal:t.sub,discount:t.promo,delivery:t.del,total:t.total,status:"pending",created_at:new Date().toISOString()};
+ const saved=await sbInsert("orders",{customer_name:name,phone,area:order.area,address:addr,delivery_slot:order.slot,payment:order.payment,note:order.note,items,subtotal:t.sub,discount:t.promo,delivery_charge:t.del,total:t.total,status:"pending"});
+ const orders=JSON.parse(localStorage.getItem("bz_orders")||"[]");orders.unshift(order);localStorage.setItem("bz_orders",JSON.stringify(orders));
+ const text=encodeURIComponent(`BAZAARZO Order ${oid}\nName: ${name}\nPhone: ${phone}\nArea: ${order.area}\nAddress: ${addr}\nSlot: ${order.slot}\nPayment: ${order.payment}\n`+items.map(i=>`- ${i.bn} (${i.en}) x${i.qty} = ৳${i.price*i.qty}`).join("\n")+`\nTotal: ৳${Math.round(t.total)}`);
+ $("orderDone").innerHTML=`<div class="success"><b>অর্ডার সফল হয়েছে</b><br>Order ID: <b>${oid}</b><br>Total: <b>${money(t.total)}</b> · ${order.payment}<br>${saved?"Saved to Supabase.":"Saved on this phone (Supabase orders table pending)." }<br><a href="https://wa.me/8801603143663?text=${text}" target="_blank" rel="noopener"><b>WhatsApp-এ অর্ডার পাঠান</b></a></div>`;
+ cart={};saveCart();renderOrders();renderAdmin()};
+function renderOrders(){const o=JSON.parse(localStorage.getItem("bz_orders")||"[]");
+ $("myOrders").innerHTML=o.length?o.map(x=>`<div class="faq"><div><b>${x.id}</b> · ${money(x.total)} · ${x.status}<br><span class="note">${x.items.map(i=>i.bn+" ×"+i.qty).join(", ")}</span><br><button class="mini" onclick="reorder('${x.id}')">Reorder</button></div></div>`).join(""):"<p class='note'>এখনো কোনো অর্ডার নেই।</p>"}
+function reorder(id){const o=JSON.parse(localStorage.getItem("bz_orders")||"[]").find(x=>x.id===id);if(!o)return;o.items.forEach(i=>cart[i.id]=(cart[i.id]||0)+i.qty);saveCart();openCart()}
+function renderAdmin(){const o=JSON.parse(localStorage.getItem("bz_orders")||"[]");
+ $("adminOrders").innerHTML=o.length?o.map(x=>`<p><b>${x.id}</b> ${x.name} ${x.phone} — ${money(x.total)} (${x.status})</p>`).join(""):"<p class='note'>No local orders.</p>"}
+function addProduct(){const bn=$("apName").value.trim(),price=+$("apPrice").value;if(!bn||!(price>0)){toast("Name and price needed");return}
+ const p={id:Date.now(),bn,en:$("apEn").value.trim()||bn,cat:$("apCat").value,price,old:0,unit:$("apUnit").value||"1 pc",stock:true,desc:bn+" — added by Saif (local demo)."};
+ const ex=JSON.parse(localStorage.getItem("bz_extra")||"[]");ex.push(p);localStorage.setItem("bz_extra",JSON.stringify(ex));products.push(p);applyFilters();toast("Product added locally")}
+$("q").addEventListener("input",applyFilters);
+$("areaTop").onchange=e=>$("coArea").value=e.target.value;
+function checkAdmin(){$("admin").classList.toggle("hidden",location.hash!=="#admin");renderAdmin()}
+addEventListener("hashchange",checkAdmin);
+renderCats();applyFilters();renderCartBadge();renderOrders();checkAdmin();
+</script></body></html>
